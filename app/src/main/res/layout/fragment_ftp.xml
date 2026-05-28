@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.ftp.FtpFragment">
+
+    <TextView
+        android:id="@+id/text_ftp_path"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFE0E0E0"
+        android:padding="8dp"
+        android:textSize="12sp"
+        android:typeface="monospace"
+        tools:text="ftp://192.168.1.40:2121/" />
+
+    <TextView
+        android:id="@+id/text_ftp_error"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFCDD2"
+        android:padding="8dp"
+        android:textColor="#FFD32F2F"
+        android:visibility="gone"
+        tools:text="连接失败"
+        tools:visibility="visible" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerview_ftp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:listitem="@layout/item_ftp" />
+
+</LinearLayout>
